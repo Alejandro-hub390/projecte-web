@@ -1,0 +1,33 @@
+/* Página de contenido endgame (se carga después de styles.css) */
+.hero h1 { max-width: 26ch; }
+.version {
+  background: var(--superficie); border: 1px solid var(--borde);
+  border-radius: var(--radio); padding: 1.25rem; margin-top: 1.5rem;
+}
+.version h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; }
+.version h4 { margin: 1.25rem 0 .5rem; font-size: 1.05rem; color: var(--acento); }
+.fechas { font-size: .9rem; font-weight: 400; color: var(--texto-suave); }
+.nota { color: var(--texto-suave); font-size: .95rem; }
+.aviso-datos {
+  margin-top: 1.5rem; padding: 1rem 1.25rem;
+  border-left: 4px solid var(--acento); background: var(--superficie); border-radius: 0 var(--radio) var(--radio) 0;
+}
+.aviso-datos p { margin: 0; }
+.totales { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; list-style: none; padding: 0; margin: 0 0 1rem; color: var(--texto-suave); }
+.enem { list-style: none; margin: 0; padding: 0; display: grid; gap: .15rem; font-size: .92rem; }
+.oleada { color: var(--texto-suave); font-size: .85rem; }
+.version .tabla-envoltorio { margin: 1rem 0 0; }
+.version table { min-width: 620px; }
+td { vertical-align: top; }
+details { margin-top: 1rem; border: 1px solid var(--borde); border-radius: var(--radio); padding: .6rem 1rem; background: var(--fondo); }
+details summary { cursor: pointer; font-weight: 600; }
+details .tabla-envoltorio { margin-top: .75rem; }
+.jefes { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 1rem 0; }
+.jefes figure { margin: 0; background: var(--fondo); border: 1px solid var(--borde); border-radius: var(--radio); overflow: hidden; }
+.jefes img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.jefes figcaption { padding: .6rem .8rem; font-size: .92rem; font-weight: 600; }
+.jefes .sin-img { padding: .25rem 0; }
+@media (max-width: 600px) { .version { padding: 1rem; } }
+
+.enem li { display: block; }
+.miniatura { width: 40px; height: 40px; object-fit: contain; vertical-align: middle; margin-right: .5rem; border-radius: 6px; background: var(--fondo); }
